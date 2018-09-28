@@ -24,9 +24,21 @@ In order to implement our application, we will need to work on Android Studio an
 
 ## **OUTPUT**
 ![](![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment1/1.JPG))
+
 ![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment1/2.JPG)
+
 ![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment1/Screenshot_20180927-131531%20(1).png)
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment1/Screenshot_20180927-131536.png)
+
 ![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment1/3.JPG)
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment1/IMG_9985.JPG)
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment1/IMG_9986%20(1).JPG)
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment1/IMG_9984.jpg)
+
 
 
 
