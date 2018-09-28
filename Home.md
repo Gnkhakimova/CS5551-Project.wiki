@@ -20,8 +20,13 @@ Technology is evolving every day, so creating an interactive web application by 
 
 ## **System Features**
 
-In order to implement our application we will need to work on Android Studio and use different APIs which will help us to scan the license plate. We will be testing our application on real device with real products.
+In order to implement our application, we will need to work on Android Studio and use different APIs which will help us to scan the license plate. We will be testing our application on the real device with real products.
 
 ## **OUTPUT**
+![](![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment1/1.JPG))
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment1/2.JPG)
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment1/Screenshot_20180927-131531%20(1).png)
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment1/3.JPG)
+
 
 
