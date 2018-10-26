@@ -90,10 +90,21 @@ Clarifai API: We are using Clarifai to predict image by passing image URL. We ar
 
 ### CLASS DIAGRAM
 
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/12.jpg)
+
 
 ### USE CASE
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/13.jpg)
+
 ### SEQUENCE
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/14.jpg)
+
 ### ARCHITECTURE
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/15.jpg)
+
 ### USER STORIES
 * As a user I want to login to the application so that I can access the application.
 * As a user I want to use the camera so that I can click the picture.
@@ -101,6 +112,11 @@ Clarifai API: We are using Clarifai to predict image by passing image URL. We ar
 * As a user I want to check the result of the car so that I can notify to police as it is stolen.
 ## **TESTING**
 ### UNIT TESTING
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/unit.JPG)
+
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/UNIT%201.JPG)
 ### IMPLEMENTATION
 ### DEPLOYMENT
 ### ** PROJECT MANAGEMENT**
