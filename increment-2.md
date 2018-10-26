@@ -74,6 +74,8 @@ Clarifai API: We are using Clarifai to predict image by passing image URL. We ar
 ## **DETAIL DESIGN OF FEATURES**
 ### WIREFRAMES
 
+
+
 ### CLASS DIAGRAM
 ### USE CASE
 ### SEQUENCE
