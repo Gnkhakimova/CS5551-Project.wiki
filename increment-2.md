@@ -63,10 +63,13 @@ We have created the burndown chart for the issues we created and we also attache
 
 ### EXISTING SERVICES/REST API's USED
 
-FACEBOOK API: We gave facebook as an O Auth login to the users for login into the application. Which is the easy way to login for many of the users as it is one of the common social media?
+FACEBOOK API: We gave Facebook as an O Auth login to the users for login into the application. Which is the easy way to login for many of the users as it is one of the common social media?  
+
 OpenALPR: This API is used in the application to get the basic details of the car by taking the picture of the license plate.
 
-HEROKU: It is a pass, it allows us to deploy our application and make calls to get the information available to our application.
+HEROKU: It is a pass, it allows us to deploy our application and make calls to get the information available to our application.   
+ 
+Clarifai API: We are using Clarifai to predict image by passing image URL. We are using General model to perform image recognition and displaying first three results.
 
 ## **DETAIL DESIGN OF FEATURES**
 ### WIREFRAMES
