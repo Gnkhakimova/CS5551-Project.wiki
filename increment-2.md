@@ -89,8 +89,8 @@ Clarifai API: We are using Clarifai to predict image by passing image URL. We ar
 ### ** PROJECT MANAGEMENT**
 ### Work Completed
 The tasks we completed in this increment
-* Clarifai API used for getting information about how many passengers are there in the car.
-* Mlab, Mongo DB are used to store the database.
+* Clarifai API used for getting information about image with passengers in the car.
+* Mlab, Mongo DB and Firebase DB are used to store the database.
 * Heroku to deploy our application and get access by making calls.
 ### RESPONSIBILITY  AND TIME TAKEN
 ### CONTRIBUTORS
