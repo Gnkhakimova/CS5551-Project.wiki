@@ -72,11 +72,25 @@ HEROKU: It is a pass, it allows us to deploy our application and make calls to g
 Clarifai API: We are using Clarifai to predict image by passing image URL. We are using the General model to perform image recognition and displaying the first three results. We tried to perform person could but is not available withing Clarifai yet. 
 
 ## **DETAIL DESIGN OF FEATURES**
+
 ### WIREFRAMES
+
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/99.jpg)
+
+
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/10.jpg)
+
+
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/11.jpg)
 
 
 
 ### CLASS DIAGRAM
+
+
 ### USE CASE
 ### SEQUENCE
 ### ARCHITECTURE
