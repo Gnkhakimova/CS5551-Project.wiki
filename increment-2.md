@@ -37,15 +37,23 @@ As there is too many application which provides you the information about the ca
 ### ZEN-HUB SCREENSHOT
 In the second increment, we have different issues related to social media login, license plate reader, getting details of the car. Which includes API for reading the license plate and another API to make calls to the database and get the result.
 
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%20inc%202/issue3.JPG)
+
+
 ### STORIES
-As a user, we want to login to the page
-We need to take a picture of the license plate
-It displays the result of the license plate
-The user needs to enter license plate details if needed to know whether it is stolen or  not
-Now the search is done by license number and displays the result by retrieving data from the database
+* As a user, we want to login to the page
+* We need to take a picture of the license plate
+* It displays the result of the license plate
+* The user needs to enter license plate details if needed to know whether it is stolen or  not
+* Now the search is done by license number and displays the result by retrieving data from the database
 
 ### PROJECT TIMELINE, MEMBERS AND TASK RESPONSIBILITY
 We have created the issues according to the work. The below screenshots are the issues in their respective categorization based on the completion of the work.
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%20inc%202/issue.JPG)
+
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%20inc%202/issue2.JPG)
 
 ### TASK RESPONSIBILITIES
 PRANITHA-Mongo, Mlab, UML diagrams.
