@@ -69,7 +69,7 @@ OpenALPR: This API is used in the application to get the details of the car by t
 
 HEROKU: It is a pass, it allows us to deploy our application and make calls to get the information available to our application. We create a server using Node.js and added two endpoints for adding and searching license plate. Added MongoDB dependencies to it so our server will have access to our database. We are passing plate number to GET request and getting information if the car is stolen or if it was involved in the car accident. Also, we can add plate number into our database. Since we could not find any open and free APIs to get information about the vehicle we created our own server with example data-sets.        
  
-Clarifai API: We are using Clarifai to predict image by passing image URL. We are using the General model to perform image recognition and displaying the first three results.
+Clarifai API: We are using Clarifai to predict image by passing image URL. We are using the General model to perform image recognition and displaying the first three results. We tried to perform person could but is not available withing Clarifai yet. 
 
 ## **DETAIL DESIGN OF FEATURES**
 ### WIREFRAMES
