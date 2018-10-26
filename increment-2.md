@@ -49,8 +49,11 @@ We have created the issues according to the work. The below screenshots are the 
 
 ### TASK RESPONSIBILITIES
 PRANITHA-Mongo, Mlab
+
 GULNOZA-Cloud deploying(Heroku)
+
 SUSHMA-Integration of pages
+
 KALYAN-UI, Test cases
 
 ### BURN-DOWN CHART
