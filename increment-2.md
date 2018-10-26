@@ -25,7 +25,7 @@ The objective of this application is to find whether the car is stolen or whethe
 
 ### SPECIFIC FEATURES:
 Using the camera we can upload the image and find the data easily
-We can also go through the records round the clock aytime anywhere
+We can also go through the records round the clock anytime anywhere
 We can easily identify the car if it was stolen or crashed 
 We can notify the police by updating the data by giving car license number and whether it is crashed or stolen.
 
@@ -35,7 +35,7 @@ As there is too many application which provides you the information about the ca
 ## **3.PROJECT PLAN**
 
 ### ZEN-HUB SCREENSHOT
-In the second increment, we have different issues related to social media login, license plate reader, getting details of the car. Which includes API for reading the license plate and another api to make calls to the database and get the result.
+In the second increment, we have different issues related to social media login, license plate reader, getting details of the car. Which includes API for reading the license plate and another API to make calls to the database and get the result.
 
 ### STORIES
 As a user, we want to login to the page
@@ -92,8 +92,11 @@ The tasks we completed in this increment
 ### RESPONSIBILITY  AND TIME TAKEN
 ### CONTRIBUTORS
 PRANITHA-25%
+
 GULNOZA-25%
+
 SUSHMA-25%
+
 KALYAN-25%
 
 
