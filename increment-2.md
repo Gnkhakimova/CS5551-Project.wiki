@@ -50,7 +50,7 @@ We have created the issues according to the work. The below screenshots are the 
 ### TASK RESPONSIBILITIES
 PRANITHA-Mongo, Mlab, UML diagrams.
 
-GULNOZA-Server, endpoints creation and deployment to Heroku, Firebase integration for registration page, Clarifai API
+GULNOZA-Server, endpoints creation and deployment to Heroku, Firebase integration for registration page, Clarifai API, Node.js which connect to Mongo DB to perform search and add to database. 
 
 SUSHMA-Integration of pages, Wireframes
 
