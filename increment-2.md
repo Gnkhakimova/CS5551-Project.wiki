@@ -63,11 +63,11 @@ We have created the burndown chart for the issues we created and we also attache
 
 ### EXISTING SERVICES/REST API's USED
 
-FACEBOOK API: We gave Facebook as an O Auth login to the users for login into the application. Which is the easy way to login for many of the users as it is one of the common social media?  
+FACEBOOK API: We gave Facebook as an O Auth login to the users for login into the application. Which is the easy way to login for many of the users as it is one of the common social media.  
 
-OpenALPR: This API is used in the application to get the basic details of the car by taking the picture of the license plate.
+OpenALPR: This API is used in the application to get the details of the car by taking the picture of the license plate, it returns Plate number, Model, Year, State and color of the vehicle.
 
-HEROKU: It is a pass, it allows us to deploy our application and make calls to get the information available to our application.   
+HEROKU: It is a pass, it allows us to deploy our application and make calls to get the information available to our application. We create server using Node.js and added two endpoints for adding and searching license plate. Added MongoDB dependencies to it so our server will have access to our database. We are passing plate number to GET request and getting information if car is stolen or if it was involved in car accident. Also we can add plate number into our database. Since we could not find any open and free APIs to get information about vehicle we created our own server with example data-sets.        
  
 Clarifai API: We are using Clarifai to predict image by passing image URL. We are using General model to perform image recognition and displaying first three results.
 
