@@ -143,7 +143,6 @@ We have created the burndown chart for the issues we created and we also attache
 ![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/20.jpg)
 
 
-![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/21.jpg)
 
 
 ![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/8.jpg)
