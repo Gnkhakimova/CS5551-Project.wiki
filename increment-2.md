@@ -125,9 +125,30 @@ We have created the burndown chart for the issues we created and we also attache
 
 
 ![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/UNIT%201.JPG)
-### IMPLEMENTATION
-### DEPLOYMENT
-### ** PROJECT MANAGEMENT**
+
+## **IMPLEMENTATION AND DEPLOYMENT**
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/16.jpg)
+
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/17.jpg)
+
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/18.jpg)
+
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/19.jpg)
+
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/20.jpg)
+
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/21.jpg)
+
+
+## **PROJECT MANAGEMENT**
+
+
 ### Work Completed
 The tasks we completed in this increment
 * Clarifai API used for getting information about image with passengers in the car.
