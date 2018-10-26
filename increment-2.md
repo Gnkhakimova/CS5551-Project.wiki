@@ -50,7 +50,7 @@ We have created the issues according to the work. The below screenshots are the 
 ### TASK RESPONSIBILITIES
 PRANITHA-Mongo, Mlab
 
-GULNOZA-Cloud deploying(Heroku)
+GULNOZA-Server, endpoints creation and deployment to Heroku, Firebase integration for registration page, Clarifai API
 
 SUSHMA-Integration of pages
 
