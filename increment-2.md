@@ -183,7 +183,18 @@ The tasks we completed in this increment
 * Clarifai API used for getting information about image with passengers in the car.
 * Mlab, Mongo DB and Firebase DB are used to store the database.
 * Heroku to deploy our application and get access by making calls.
+
 ### RESPONSIBILITY  AND TIME TAKEN
+* End point creation and deployment to heroku: Gulnoza 2hr
+* Mlab,Mongo: Pranitha 1:30hr
+* Clarifai API, Node.js connection: Gulnoza 1hr
+* Design Elements:Pranitha,kalyan,Gulnoza 3hr 
+* UML Diagram Creation:Pranitha 2hr
+* WireFrames: Sushma 1:30hr
+* Integrating Pages: Sushma 2hr
+* User Stories: Kalyan 1:30hr
+* Unit Test cases: Kalyan 2hr
+* Project Increment Report: Pranitha 1/2 hr, Gulnoza 1/2 hr, Sushma 1/2 hr, Kalyan 1/2hr
 ### CONTRIBUTORS
 PRANITHA-25%
 
