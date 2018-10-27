@@ -67,6 +67,8 @@ KALYAN-UI, Test cases, User stories
 ### BURN-DOWN CHART
 We have created the burndown chart for the issues we created and we also attached milestones for that. Below are the respective screenshots for the burndown chart.
 
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%20inc%202/burndown.JPG)
+
 ## **4.SECOND INCREMENT REPORT**
 
 ### EXISTING SERVICES/REST API's USED
@@ -162,6 +164,12 @@ We have created the burndown chart for the issues we created and we also attache
 
 
 ![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/1.jpg)
+
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%20inc%202/IMG_1347.JPG?raw=true)
+
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%20inc%202/D28DBBDD-932A-4186-B089-B57BD8A233F7.jpg?raw=true)
 
 
 
