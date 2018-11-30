@@ -5,8 +5,11 @@
 ### **TEAM 14**
 
 1.PRANITHA SAROJ KARUMANCHI
+
 2.GULNOZA KHAKIMOVA
+
 3.SUSHMASRI SURAPANENI
+
 4.SAI KALYAN VYTLA
 
 ### **INTRODUCTION**
@@ -18,22 +21,25 @@ In these days the car was stolen, cars been crashed are the common problems ever
 **OVERALL GOAL**
 The overall goal of this application is to find the stolen car or crashed car and then getting the location of the car. Once after getting the location, it will be sent to the user as a message. For doing all this we use different APIs to get real-time data.
 
-**SPECIFIC OBJECTIVES**
+### **SPECIFIC OBJECTIVES**
 
 The main objectives of this application are to find whether the car is stolen or not and also is it crashed or not. It also obtains the location of the stolen car and then sends the message to the user about that particular car. A user can also enter the details of the car like it is stolen or crashed. So, that one can add information and can also get the information about the car by searching the license plate.
 
-**SPECIFIC FEATURES**
+### **SPECIFIC FEATURES**
 
 The important features like using the camera to click the license plate and find it whether it is stolen or crashed. The location update is also one of the key features, in this application we get the location of the stolen car and is updated to the user.
 
-### **3.PROJECT PLAN **
+### **3.PROJECT PLAN**
 
-**ZENHUB **
+
+### **ZENHUB**
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%20inc%202/issue3.JPG)
 
 In zenhub, we created issues related to increment 3. The main issue is updating  UI, Finding user location and also using clarify API to record moving car and get information. Creating a database both in mobile and web application. All these issues are created in the zenhub.
 
 
-**STORIES **
+### **STORIES **
 
 * User will login to the application.
 * On begin user use the camera to take a picture
@@ -42,37 +48,75 @@ In zenhub, we created issues related to increment 3. The main issue is updating 
 * Owner gets the car location.
 * If the result shows car is not stolen user goes back to home.
 
-**PROJECT  TIMELINE, MEMBERS AND TASK RESPONSIBILITY**
+### **PROJECT  TIMELINE, MEMBERS AND TASK RESPONSIBILITY**
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%20inc%202/issue.JPG)
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%20inc%202/issue2.JPG)
 
 We divided the work based on the issues we created. Below are the screenshots regarding the issues we created and the work completed in developing this application.
 
 
-**TASK RESPONSIBILITY**
+### **TASK RESPONSIBILITY**
 
 PRANITHA-
+
 GULNOZA-
+
 SUSHMA-
+
 KALYAN-
 
-**BURNDOWN CHART**
+### **BURNDOWN CHART**
 
 We created the milestones and the work we down in progressive time is shown in this burndown chart. We reached all the milestone in time by completing all the issues.
 
-**4.THIRD INCREMENT REPORT**
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%20inc%202/burndown.JPG)
 
-**EXISTING SERVICES/REST API'S USED**
 
-**DETAIL DESIGN OF FEATURES**
+### **4.THIRD INCREMENT REPORT**
 
-**CLASS DIAGRAM**
+### **EXISTING SERVICES/REST API'S USED**
 
-**USE CASE**
+### **DETAIL DESIGN OF FEATURES**
 
-**SEQUENCE**
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/99.jpg)
 
-**ARCHITECTURE**
 
-**UNIT TESTING**
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/10.jpg)
+
+
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/11.jpg)
+
+
+### **CLASS DIAGRAM**
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/12.jpg)
+
+
+### **USE CASE**
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/13.jpg)
+
+
+### **SEQUENCE**
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/14.jpg)
+
+
+### **ARCHITECTURE**
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/15.jpg)
+
+### **UNIT TESTING**
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/unit.JPG)
+
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/documentation%20proj%20increment%202/UNIT%201.JPG)
+
 
 **IMPLEMENTATION AND DEPLOYMENT**
 
@@ -80,13 +124,16 @@ We created the milestones and the work we down in progressive time is shown in t
 
  **WORK COMPLETED**
 
-**RESPONSIBILITIES AND TIME TAKEN**
+### **RESPONSIBILITIES AND TIME TAKEN**
 
-**CONTRIBUTORS**
+### **CONTRIBUTORS**
 
 PRANITHA-25%
+
 GULNOZA-25%
+
 SUSHMA-25%
+
 KALYAN-25%
 
 
