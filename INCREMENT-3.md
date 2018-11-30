@@ -1,0 +1,51 @@
+# **PROJECT INCREMENT 3**
+
+## **SMART POLICE**
+
+### **TEAM 14**
+
+1.PRANITHA SAROJ KARUMANCHI
+2.GULNOZA KHAKIMOVA
+3.SUSHMASRI SURAPANENI
+4.SAI KALYAN VYTLA
+
+### **INTRODUCTION**
+
+In these days the car was stolen, cars been crashed are the common problems everyone is facing. So, our application helps the people in finding the stolen cars and it also helps in finding the crashed cars. Which makes work easy for the public and police.
+
+### **PROJECT GOALS AND OBJECTIVES**
+
+**OVERALL GOAL**
+The overall goal of this application is to find the stolen car or crashed car and then getting the location of the car. Once after getting the location, it will be sent to the user as a message. For doing all this we use different APIs to get real-time data.
+
+**SPECIFIC OBJECTIVES**
+
+The main objectives of this application are to find whether the car is stolen or not and also is it crashed or not. It also obtains the location of the stolen car and then sends the message to the user about that particular car. A user can also enter the details of the car like it is stolen or crashed. So, that one can add information and can also get the information about the car by searching the license plate.
+
+**SPECIFIC FEATURES**
+
+The important features like using the camera to click the license plate and find it whether it is stolen or crashed. The location update is also one of the key features, in this application we get the location of the stolen car and is updated to the user.
+
+### **3.PROJECT PLAN **
+
+**ZENHUB **
+
+In zenhub, we created issues related to increment 3. The main issue is updating  UI, Finding user location and also using clarify API to record moving car and get information. Creating a database both in mobile and web application. All these issues are created in the zenhub.
+
+
+**STORIES **
+
+* User will login to the application.
+* On begin user use the camera to take a picture
+* Using clarify user get the result 
+* If the result shows that car is stolen then it sends the message to an owner
+* Owner gets the car location.
+* If the result shows car is not stolen user goes back to home.
+
+**PROJECT  TIMELINE,MEMBERS AND TASK RESPONSIBILITY**
+
+
+
+
+
+
