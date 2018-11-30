@@ -42,7 +42,52 @@ In zenhub, we created issues related to increment 3. The main issue is updating 
 * Owner gets the car location.
 * If the result shows car is not stolen user goes back to home.
 
-**PROJECT  TIMELINE,MEMBERS AND TASK RESPONSIBILITY**
+**PROJECT  TIMELINE, MEMBERS AND TASK RESPONSIBILITY**
+
+We divided the work based on the issues we created. Below are the screenshots regarding the issues we created and the work completed in developing this application.
+
+
+**TASK RESPONSIBILITY**
+
+PRANITHA-
+GULNOZA-
+SUSHMA-
+KALYAN-
+
+**BURNDOWN CHART**
+
+We created the milestones and the work we down in progressive time is shown in this burndown chart. We reached all the milestone in time by completing all the issues.
+
+**4.THIRD INCREMENT REPORT**
+
+**EXISTING SERVICES/REST API'S USED**
+
+**DETAIL DESIGN OF FEATURES**
+
+**CLASS DIAGRAM**
+
+**USE CASE**
+
+**SEQUENCE**
+
+**ARCHITECTURE**
+
+**UNIT TESTING**
+
+**IMPLEMENTATION AND DEPLOYMENT**
+
+### **PROJECT MANAGEMENT**
+
+ **WORK COMPLETED**
+
+**RESPONSIBILITIES AND TIME TAKEN**
+
+**CONTRIBUTORS**
+
+PRANITHA-25%
+GULNOZA-25%
+SUSHMA-25%
+KALYAN-25%
 
 
 
