@@ -39,7 +39,7 @@ The important features like using the camera to click the license plate and find
 In zenhub, we created issues related to increment 3. The main issue is updating  UI, Finding user location and also using clarify API to record moving car and get information. Creating a database both in mobile and web application. All these issues are created in the zenhub.
 
 
-### **STORIES **
+### **STORIES**
 
 * User will login to the application.
 * On begin user use the camera to take a picture
