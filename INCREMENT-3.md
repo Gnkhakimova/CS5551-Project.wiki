@@ -59,13 +59,13 @@ We divided the work based on the issues we created. Below are the screenshots re
 
 ### **TASK RESPONSIBILITY**
 
-PRANITHA-
+PRANITHA- Worked on location and mongodb. 
 
 GULNOZA- Implemented Authentication using Firebase and Facebook, implemented OpenAL API to get information by license plate, created and deployed endpoints to Heroku using Node.js, implemented connection to MongoDB to get information about vehicle, implemented message sending to user phone using Twilio, implemented Face Verification using Microsoft Cognitive Service Face API 
 
-SUSHMA-
+SUSHMA- Worked on location part and text to speech application.
 
-KALYAN-
+KALYAN- Mobile app UI and integration of pages
 
 ### **BURNDOWN CHART**
 
@@ -131,12 +131,28 @@ We created the milestones and the work we down in progressive time is shown in t
 
 **IMPLEMENTATION AND DEPLOYMENT**
 
+
 ### **PROJECT MANAGEMENT**
 
  **WORK COMPLETED**
+* Used OpenAL API to get license plate.
+* Mongodb : store data and handling data related operations.
+* Face verification is used to check if the owner is present in the car or not.
+* For face detection, we are using Azure Cognitive Services
 
 
 ### **RESPONSIBILITIES AND TIME TAKEN**
+* End point creation and deployment to heroku: Gulnoza 2hr
+* Mlab,Mongo: Pranitha 1:30hr
+* OpenAL API, Face API,Twilio : Gulnoza 1hr
+* Design Elements:Pranitha,kalyan,Gulnoza 3hr 
+* UML Diagram Creation: Pranitha 2hr
+* WireFrames: Sushma 1:30hr
+* Integrating Pages: Kalyan 2hr
+* Location application : sushma,pranitha 2hr
+* User Stories: sushma 1:30hr
+* Unit Test cases: Kalyan 2hr
+* Project Increment Report: Pranitha 1/2 hr, Gulnoza 1/2 hr, Sushma 1/2 hr, Kalyan 1/2hr
 
 ### **CONTRIBUTORS**
 
