@@ -131,6 +131,26 @@ We created the milestones and the work we down in progressive time is shown in t
 
 **IMPLEMENTATION AND DEPLOYMENT**
 
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%203/Screenshot_20181130-231200_Lab3.jpg)
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%203/Screenshot_20181130-231207_Lab3.jpg)
+
+![]( https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%203/Screenshot_20181130-231537_Lab3.jpg)
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%203/Screenshot_20181130-231611_Camera.jpg)
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%203/Screenshot_20181130-231616_Lab3.jpg)
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%203/Screenshot_20181130-231634_Lab3.jpg)
+
+![]( https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%203/Screenshot_20181130-231801_Camera.jpg)
+
+![]( https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%203/Screenshot_20181130-231809_Lab3.jpg)
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%203/Screenshot_20181130-231926_Camera.jpg)
+
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%203/temp.JPG)
+
 
 ### **PROJECT MANAGEMENT**
 
