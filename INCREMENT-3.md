@@ -151,6 +151,8 @@ We created the milestones and the work we down in progressive time is shown in t
 
 ![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%203/temp.JPG)
 
+![](https://github.com/Gnkhakimova/CS5551-Project/blob/master/Documentation/doc%203/IMG_0960.PNG)
+
 
 ### **PROJECT MANAGEMENT**
 
