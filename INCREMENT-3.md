@@ -61,7 +61,7 @@ We divided the work based on the issues we created. Below are the screenshots re
 
 PRANITHA-
 
-GULNOZA-Implemented OpenAL API to get information by license plate, created and deployed endpoints to Heroku using Node.js, implemented connection to MongoDB to get information about vehicle, implemented message sending to user phone using Twilio, implemented Face Verification using Microsoft Cognitive Service Face API 
+GULNOZA- Implemented Authentication using Firebase and Facebook, implemented OpenAL API to get information by license plate, created and deployed endpoints to Heroku using Node.js, implemented connection to MongoDB to get information about vehicle, implemented message sending to user phone using Twilio, implemented Face Verification using Microsoft Cognitive Service Face API 
 
 SUSHMA-
 
