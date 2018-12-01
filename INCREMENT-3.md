@@ -77,6 +77,17 @@ We created the milestones and the work we down in progressive time is shown in t
 ### **4.THIRD INCREMENT REPORT**
 
 ### **EXISTING SERVICES/REST API'S USED**
+* For this project we have used OpenAL API to get license plate.
+* Using Heroku we have deployed endpoints.
+* Mongodb : store data and handling data related operations(update,delete,add)
+* To enter text we have created server.
+* Face verification is used to check if the owner is present in the car or not.
+* Our application has two modes online and offline.
+* Online while driving and scanning license plates.
+* Offline to check if the owner is present or not.
+* For face detection, we are using Azure Cognitive Services
+* Face API - which is machine learning API - using two endpoints Detect and Verify
+* Twilio - cloud communication platform used for sending text message regarding the location of stolen car.
 
 ### **DETAIL DESIGN OF FEATURES**
 
@@ -123,6 +134,7 @@ We created the milestones and the work we down in progressive time is shown in t
 ### **PROJECT MANAGEMENT**
 
  **WORK COMPLETED**
+
 
 ### **RESPONSIBILITIES AND TIME TAKEN**
 
