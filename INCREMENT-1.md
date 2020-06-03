@@ -7,7 +7,7 @@ Pranitha Saroj Karumanchi
 
 Sushmasri Surapaneni
 
-Sai Kalyan Vytla
+
 
 ## **Objectives**
 
